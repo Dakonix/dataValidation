@@ -1,0 +1,34 @@
+C:\Users\egzamin\Desktop\Walidacja\bin\Debug\Walidacja.exe.config
+C:\Users\egzamin\Desktop\Walidacja\bin\Debug\Walidacja.exe
+C:\Users\egzamin\Desktop\Walidacja\bin\Debug\Walidacja.pdb
+C:\Users\egzamin\Desktop\Walidacja\obj\Debug\Walidacja.csproj.AssemblyReference.cache
+C:\Users\egzamin\Desktop\Walidacja\obj\Debug\Walidacja.csproj.SuggestedBindingRedirects.cache
+C:\Users\egzamin\Desktop\Walidacja\obj\Debug\MainWindow.g.cs
+C:\Users\egzamin\Desktop\Walidacja\obj\Debug\App.g.cs
+C:\Users\egzamin\Desktop\Walidacja\obj\Debug\Walidacja_MarkupCompile.cache
+C:\Users\egzamin\Desktop\Walidacja\obj\Debug\Walidacja_MarkupCompile.lref
+C:\Users\egzamin\Desktop\Walidacja\obj\Debug\App.baml
+C:\Users\egzamin\Desktop\Walidacja\obj\Debug\MainWindow.baml
+C:\Users\egzamin\Desktop\Walidacja\obj\Debug\Walidacja.g.resources
+C:\Users\egzamin\Desktop\Walidacja\obj\Debug\Walidacja.Properties.Resources.resources
+C:\Users\egzamin\Desktop\Walidacja\obj\Debug\Walidacja.csproj.GenerateResource.cache
+C:\Users\egzamin\Desktop\Walidacja\obj\Debug\Walidacja.csproj.CoreCompileInputs.cache
+C:\Users\egzamin\Desktop\Walidacja\obj\Debug\Walidacja.exe
+C:\Users\egzamin\Desktop\Walidacja\obj\Debug\Walidacja.pdb
+C:\Users\ja\Desktop\Daniel\Szkola\Klasa 3\Desktopowe\Walidacja\bin\Debug\Walidacja.exe.config
+C:\Users\ja\Desktop\Daniel\Szkola\Klasa 3\Desktopowe\Walidacja\bin\Debug\Walidacja.exe
+C:\Users\ja\Desktop\Daniel\Szkola\Klasa 3\Desktopowe\Walidacja\bin\Debug\Walidacja.pdb
+C:\Users\ja\Desktop\Daniel\Szkola\Klasa 3\Desktopowe\Walidacja\obj\Debug\Walidacja.csproj.AssemblyReference.cache
+C:\Users\ja\Desktop\Daniel\Szkola\Klasa 3\Desktopowe\Walidacja\obj\Debug\Walidacja.csproj.SuggestedBindingRedirects.cache
+C:\Users\ja\Desktop\Daniel\Szkola\Klasa 3\Desktopowe\Walidacja\obj\Debug\MainWindow.g.cs
+C:\Users\ja\Desktop\Daniel\Szkola\Klasa 3\Desktopowe\Walidacja\obj\Debug\App.g.cs
+C:\Users\ja\Desktop\Daniel\Szkola\Klasa 3\Desktopowe\Walidacja\obj\Debug\Walidacja_MarkupCompile.cache
+C:\Users\ja\Desktop\Daniel\Szkola\Klasa 3\Desktopowe\Walidacja\obj\Debug\Walidacja_MarkupCompile.lref
+C:\Users\ja\Desktop\Daniel\Szkola\Klasa 3\Desktopowe\Walidacja\obj\Debug\App.baml
+C:\Users\ja\Desktop\Daniel\Szkola\Klasa 3\Desktopowe\Walidacja\obj\Debug\MainWindow.baml
+C:\Users\ja\Desktop\Daniel\Szkola\Klasa 3\Desktopowe\Walidacja\obj\Debug\Walidacja.g.resources
+C:\Users\ja\Desktop\Daniel\Szkola\Klasa 3\Desktopowe\Walidacja\obj\Debug\Walidacja.Properties.Resources.resources
+C:\Users\ja\Desktop\Daniel\Szkola\Klasa 3\Desktopowe\Walidacja\obj\Debug\Walidacja.csproj.GenerateResource.cache
+C:\Users\ja\Desktop\Daniel\Szkola\Klasa 3\Desktopowe\Walidacja\obj\Debug\Walidacja.csproj.CoreCompileInputs.cache
+C:\Users\ja\Desktop\Daniel\Szkola\Klasa 3\Desktopowe\Walidacja\obj\Debug\Walidacja.exe
+C:\Users\ja\Desktop\Daniel\Szkola\Klasa 3\Desktopowe\Walidacja\obj\Debug\Walidacja.pdb
